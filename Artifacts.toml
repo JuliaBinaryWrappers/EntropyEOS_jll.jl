@@ -1,174 +1,174 @@
 [[EntropyEOS]]
 arch = "aarch64"
-git-tree-sha1 = "37107812a6e977a329bdc699f3e38a84beedf024"
+git-tree-sha1 = "f78cfe8f2c376a2531d8e1505b8b4557dd81ba2e"
 os = "macos"
 
     [[EntropyEOS.download]]
-    sha256 = "7dad7b8a334040ed64c99db9f221878b3dd521b92f24e5249fb220b36f68a5f6"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "adf4f62964c51adc32721752427e02772c364d06a01b26b6c309fdc5bc4c5c42"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.aarch64-apple-darwin.tar.gz"
 [[EntropyEOS]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9015ae9c397d7a4f932e4d7a8d8fe776376d10d9"
+git-tree-sha1 = "e56a0e53f726343ac4c7514664452d01535d4137"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "53fed54954c7bef0edafae8ac03f3b2d3d1e31cab80767b736a5e086f9c4415a"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "f6f02044d998b7bdd3059556e27c72c8e7d5b637dfb66f3368365471edbc10b3"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3f502a01e3f08032c22fba1348fa6f4a3a333abe"
+git-tree-sha1 = "fbaa0f58aa0600febd81dc167568c975ebe9c16f"
 libc = "musl"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "0ca49bdbefc8b6a0ce366b1b8d6786b13f125fec55b67693da62bfdb32bac387"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "4e8f7fce823cc94839c157377e21443f034c50c780546ead6ff616c6c74ce0af"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.aarch64-linux-musl-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "aarch64"
-git-tree-sha1 = "e45fe3f9d88284b5b65a88563d9c5e055a6aad90"
+git-tree-sha1 = "f61548ec475f999812366f721a03799919706d17"
 os = "freebsd"
 
     [[EntropyEOS.download]]
-    sha256 = "ee1eba18aca539b5cfe747f20691ed1825cb8dd829d60e5b1cda49eb836f701f"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "a0e8d92e376daccde1ecfee53a239537fbc2f20282b05e426b7271772f2a7312"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.aarch64-unknown-freebsd.tar.gz"
 [[EntropyEOS]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "62b37493f2c838cfbcfb55b7096bbc6da74bb1c6"
+git-tree-sha1 = "226d7e8016152bfb311c1cdaa38230e16ac5aee9"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "f5b5c2dc8da5ebda2b361125f5de54163f636ea09069628a7882a8b9e007da5b"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "2580e0c2b0739b2a653a4afd6f583db1f06b4ae663755b243ddfaa86c6ad5954"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fb1fbd83d11215cd0ee818d19b8a620e9bed247b"
+git-tree-sha1 = "72cd10888c3486bb286b1dc38f29433d6b2240f0"
 libc = "musl"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "68a349263591d9ee9d5d351a901c8bd6ee0b1419088ca7c1d67899bb33e81585"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "cb59f3fcaa76d5ec790ad8e05ca5e0c34550c7d940820353795249e489cb547b"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "78b0e8ac86ce925d37cb0937200b9079632251b9"
+git-tree-sha1 = "c806187f8c84097f22eef22960dfbcf942c32bbc"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "33a10dca3dcd780964bd4652d352b77bb9e9be9cecb7bed7f2e2ed92c78e1bf2"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "1508474637d543881733cc18338328d49fbf05f896c9063e5d1c14737b64ab2d"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "db3378a829d5d5d71105999d336756c14db266f8"
+git-tree-sha1 = "15f45be1953214168f5cd55331831986d232541f"
 libc = "musl"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "ee12dbeed0425a8ee89d7ceacf6c95023c96c4253f943836a655cf6357dd1420"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "c333a1c6e444cdf465d890f3dbd7c9e453fe7c380a155eefa5274ccc18d80ee3"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7894f257ae009dee666cd703c52177e90020ffcd"
+git-tree-sha1 = "3684007089de488e7855b639f8132232a47c658c"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "aa12a537a5f7566da9a01f6b8694773903f0840d84cc1b6eae87aad7123f3404"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "6a2b8a7b1715921b1dc68d325c44671e8b82f3ed1941efa4c5c224c2f6296f92"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.i686-linux-gnu-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e3316d5978bf657f03228b33f062cae512db7b55"
+git-tree-sha1 = "3ce2c18fb8a874718e0367ea3114ae0f461ceaa5"
 libc = "musl"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "d4e55492a6c5586dcaaf30f72b440314779ac464b08d9d412385bb129a3e1bff"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "d85a3350b5d6e8c54f6235928c2434f74968ec13c681549a1cb8d721021b6ff8"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.i686-linux-musl-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "40d538d4037f6001c4adca0d4a94ebb0913488ee"
+git-tree-sha1 = "7cedc57574ccc416b333c6e5786ec5264c77ee88"
 os = "windows"
 
     [[EntropyEOS.download]]
-    sha256 = "2a2be5527e1cef5efb8964baacaa737266d047986ab45d8dd6626e7b8c69d330"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "40fb9d7eac6a219431c5dae28b17e8ccf29ac67a6e92117b0f5eecd4001a410c"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.i686-w64-mingw32-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0a10593ffdc2abb6268e9c2b7bd84dbe04d58929"
+git-tree-sha1 = "ac4b44cb02d2a9f27c99871f033c21e68d8d1aac"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "cf401db0c0bcd2f575fe8765645fcd30eda3e6a36eb33b84b401a965906de185"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "0d3ea83506c3b0ff2c41703944db4f5fbb6c07a15441a32255e3b8a8f101dd21"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ced89fbbd830f94cb2c743eb6745c78ac8734906"
+git-tree-sha1 = "84e0aeb15d610dcf5f5ee154bc0a362fbbcbed31"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "2af1c8247a5f9c806f10b0dcae448449dd77cd9e29ac10eb18b51dd974bc6fbd"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "aeb9288a446b496d801102b04098333f9d04520f1e181c66e7ca3a47525a2144"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.riscv64-linux-gnu-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "x86_64"
-git-tree-sha1 = "9c3a30a6db155d1b32987e00668b7f5914d5d8aa"
+git-tree-sha1 = "2127d4ac7cb4de1a3ecdb1fdec83d2b9cb29c394"
 os = "macos"
 
     [[EntropyEOS.download]]
-    sha256 = "5d31191830a0dee60d7533a128443eba961494435e7b1dd0a7aff3732c35487c"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "0464737cfa1475f18e1cf65d1cbe625801e624de4b2b4e5487a7ab4ecbc2eabf"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.x86_64-apple-darwin.tar.gz"
 [[EntropyEOS]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f6713a6451247ac2983485f25900d5daae2da060"
+git-tree-sha1 = "8df91817528bf3c0158dce70e002d6507a3e94cb"
 libc = "glibc"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "e72d4485de2d2193d00222807ef93cb483a918050c3fb0adf713dd456a99842a"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "ed42c378ad7f976c059ba69ebaada02973c8a968fa3f4b733984d49977bef33b"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "614fef733e530f1423c9041b28b5cd921b12d5f9"
+git-tree-sha1 = "294e21878b7133f872a8dc9b5e7f8df9f3d0ceec"
 libc = "musl"
 os = "linux"
 
     [[EntropyEOS.download]]
-    sha256 = "875ec585165fa0d2c9c690181b4291553029967836ad8b3e99877feb1073f865"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "7c7c774190cc02c819ecfd3d77eb52e20ab58acf3d1e57bbf371efa63ef8b422"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.x86_64-linux-musl-cxx11.tar.gz"
 [[EntropyEOS]]
 arch = "x86_64"
-git-tree-sha1 = "dee03fb885ec0d1df5b9cfa227ea603e3f2d6770"
+git-tree-sha1 = "c2870b071371beb77fd60ebeee139044dd4359d8"
 os = "freebsd"
 
     [[EntropyEOS.download]]
-    sha256 = "e3736cf0c3b28e5da0a7437970a04f2460781d14ecb6c48b290565c23a2c2902"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "36311c90f174e129f404716eba5422ce1e8309b5c540050efd31c962e0d73afd"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.x86_64-unknown-freebsd.tar.gz"
 [[EntropyEOS]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "42ca4bb0a1aaeac2713afd5e215bdef0741227dd"
+git-tree-sha1 = "f2634956fb1aa22011a2f594b0f8425b3548ab29"
 os = "windows"
 
     [[EntropyEOS.download]]
-    sha256 = "e535de703f371fac57b0f4229b0993f986fa5fbf80167943e231bb37dfeb73d3"
-    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v1.3.0+0/EntropyEOS.v1.3.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "738fac7a7f1720f26fc78613fb9c97789dca825e7e1a86a7485facc4065ee641"
+    url = "https://github.com/JuliaBinaryWrappers/EntropyEOS_jll.jl/releases/download/EntropyEOS-v2.0.0+0/EntropyEOS.v2.0.0.x86_64-w64-mingw32-cxx11.tar.gz"
